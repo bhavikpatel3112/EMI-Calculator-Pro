@@ -1,0 +1,2 @@
+# Drop custom .ttf/.otf font files here and register them via react-native.config.js.
+# The app currently uses the platform System font for a native, premium feel.

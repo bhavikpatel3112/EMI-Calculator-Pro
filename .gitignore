@@ -1,0 +1,45 @@
+# OSX
+.DS_Store
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+
+# node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Metro
+.metro-health-check*
+
+# Bundle artifacts
+*.jsbundle
+
+# Ruby / CocoaPods (iOS, unused here)
+ios/
+
+# Env / secrets
+.env
+.env.*
+
+# Testing / coverage
+coverage/
+
+# Temp
+*.log
+.expo/
+
+# Local-only editor/assistant guides (never committed)
+CLAUDE.md
+.claude/
+.cursor/
+.aider*
+.vscode/

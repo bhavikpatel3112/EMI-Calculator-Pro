@@ -1,0 +1,3 @@
+# Place raster images (onboarding art, illustrations) here.
+# The app currently renders its logo and illustrations from vector icons + SVG gradients,
+# so no bitmap assets are required to run.
