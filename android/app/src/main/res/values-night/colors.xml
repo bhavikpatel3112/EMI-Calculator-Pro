@@ -1,0 +1,4 @@
+<resources>
+    <!-- Dark-mode splash background (matches the app's dark canvas #0B1120). -->
+    <color name="bootsplash_background">#0b1120</color>
+</resources>
