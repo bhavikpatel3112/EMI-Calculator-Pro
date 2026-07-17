@@ -1,0 +1,96 @@
+================================================================
+GOOGLE PLAY STORE LISTING — EMI Calculator Pro
+================================================================
+
+APP NAME (max 30 chars)
+------------------------
+EMI Calculator Pro
+
+
+SHORT DESCRIPTION (max 80 chars)
+--------------------------------
+Loan EMI calculator: charts, amortization schedule & prepayment. 100% offline
+
+
+FULL DESCRIPTION (max 4000 chars)
+---------------------------------
+EMI Calculator Pro — the fastest, cleanest way to plan any loan. Calculate your monthly EMI in seconds, see exactly how much interest you will pay, and explore your full repayment schedule — completely offline and private.
+
+Whether it is a home loan, car loan, personal loan, education loan or business loan, EMI Calculator Pro gives you accurate numbers and beautiful, easy-to-read breakdowns.
+
+★ KEY FEATURES ★
+
+• Instant EMI calculation using the standard reducing-balance formula
+• Loan presets — Home, Car, Personal, Education & Business (auto-fills typical rates)
+• Interactive charts — principal vs interest donut + interest-share ring
+• Full amortization schedule — month-by-month principal, interest & balance
+• Adjustable inputs with smooth sliders for interest rate and tenure
+• Switch tenure between years and months instantly
+
+★ SMART CALCULATORS ★
+
+• Prepayment calculator — see how much interest and time you save by paying extra
+• Loan eligibility estimator — find out how much you can borrow based on your income
+• Processing fee calculator — fee + GST and the net amount disbursed
+• Loan comparison — put two loans side by side and see which is cheaper
+
+★ MADE FOR YOU ★
+
+• 100% offline — no internet connection ever required
+• No ads, no login, no account, no tracking
+• Beautiful light & dark themes (follows your system setting)
+• Multiple currencies — ₹ INR, $ USD, € EUR, £ GBP, AED
+• Save recent calculations and mark favourites
+• Share or copy any result in one tap
+• Clean, modern, premium interface with smooth animations
+
+★ 100% PRIVATE ★
+
+Your financial information is yours alone. Every calculation runs entirely on your device. Nothing is uploaded, nothing is tracked, and no personal information is ever collected. The app works fully offline and requests no sensitive permissions.
+
+★ PERFECT FOR ★
+
+• Home buyers planning a mortgage
+• Anyone comparing loan offers
+• Borrowers checking prepayment savings
+• Students estimating education loan EMIs
+• Business owners planning finance
+• Anyone who wants quick, accurate loan maths
+
+Plan smarter. Borrow with confidence. Download EMI Calculator Pro today and take control of your loan planning — instantly, beautifully, and privately.
+
+Note: EMI Calculator Pro is a planning tool. Results are estimates for informational purposes only; actual loan terms may vary by lender.
+
+
+APP CATEGORY
+------------
+Finance
+(Alternative: Tools. Finance is recommended.)
+Suggested tags: loan, EMI, finance, calculator, budgeting
+
+
+SUPPORT EMAIL
+-------------
+bhavikpatel3112@gmail.com
+(Change to a dedicated support address if you prefer.)
+
+
+PRIVACY POLICY URL
+------------------
+https://bhavikpatel3112.github.io/EMI-Calculator-Pro/privacy-policy.html
+(Live after enabling GitHub Pages — see README / instructions.)
+
+
+GRAPHIC ASSETS
+--------------
+App icon (512 x 512 PNG):  store/icon-512.png
+Feature graphic (1024 x 500 PNG):  store/feature-graphic.png
+
+
+STILL NEEDED BEFORE PUBLISHING (Play Console will prompt for these)
+-------------------------------------------------------------------
+• 2–8 phone screenshots (min 320px, 16:9 or 9:16). Capture from the running app.
+• Content rating questionnaire (this app: no objectionable content).
+• Data safety form: declare "No data collected / No data shared".
+• Target audience & app access (no login required).
+• Signed release AAB: cd android && gradlew.bat bundleRelease  (needs an upload keystore).
